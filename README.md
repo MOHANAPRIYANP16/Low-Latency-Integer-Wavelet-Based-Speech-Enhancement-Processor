@@ -30,7 +30,6 @@ The repository is organized into two frequency domains:
     │   ├── tb/                                # Equivalence, DFT self-test, & board comparison TBs
     │   ├── sim/                               # Icarus regression runner (run_all.sh) & Python tools
     │   ├── reports/                           # Vivado bitstream (boolean_top_dft.bit), timing/util & sim logs
-    │   ├── asic_original_snapshot/            # Pristine RTL snapshot + MD5 checksums
     │   └── README.md
     │
     └── OS0255_speechasic_submission_01122026/ # Final 12.000 MHz SCL Tapeout Submission Package
