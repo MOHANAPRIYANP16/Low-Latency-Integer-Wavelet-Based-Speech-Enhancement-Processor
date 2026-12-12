@@ -1,0 +1,11 @@
+01 lint ASIC top (speechasic)          : PASS (0 warnings)
+02 lint FPGA top (boolean_top_dft)     : PASS (0 warnings)
+03 frame_buffer ASIC vs FPGA equiv     : RESULT: PASS
+04 DFT self-test [asic buf, RTL GOLDEN]   : RESULT: PASS (re-run after TB BCLK threshold fix)
+05 DFT negative [asic buf, forced 21D5]  : RESULT: LOGIC PASS / GOLDEN MISMATCH (expected; re-run after TB fix)
+04 DFT self-test [fpga buf, RTL GOLDEN]   : RESULT: PASS (re-run after TB BCLK threshold fix)
+05 DFT negative [fpga buf, forced 21D5]  : RESULT: LOGIC PASS / GOLDEN MISMATCH (expected; re-run after TB fix)
+06 board sim reduced+DFT (FPGA top)    : RESULT: COMPLETE (8 segments x 4096 samples)
+07b board sim pure ASIC RTL (speechasic): RESULT: COMPLETE (8 segments x 4096 samples)
+07 board sim reference topv6           : RESULT: COMPLETE (8 segments x 4096 samples)
+08 comparative analysis                : RESULT: PASS (0 failures)

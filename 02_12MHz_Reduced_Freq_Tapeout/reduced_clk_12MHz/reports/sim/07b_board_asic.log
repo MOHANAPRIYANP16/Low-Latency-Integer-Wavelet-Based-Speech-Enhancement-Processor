@@ -1,0 +1,10 @@
+[BOARD] seg 0 sw=00100000 done: led=00000000 led15_toggles=9 pdm_toggles=3910507
+[BOARD] seg 1 sw=00000000 done: led=00000000 led15_toggles=17 pdm_toggles=7821190
+[BOARD] seg 2 sw=00000011 done: led=00000000 led15_toggles=25 pdm_toggles=11732151
+[BOARD] seg 3 sw=00001011 done: led=00000000 led15_toggles=33 pdm_toggles=15642927
+[BOARD] seg 4 sw=00000111 done: led=00000000 led15_toggles=41 pdm_toggles=19553866
+[BOARD] seg 5 sw=00001111 done: led=00000000 led15_toggles=49 pdm_toggles=23465198
+[BOARD] seg 6 sw=00000000 done: led=00000000 led15_toggles=57 pdm_toggles=25224440
+[BOARD] seg 7 sw=00001101 done: led=00000000 led15_toggles=65 pdm_toggles=26984572
+[BOARD] RESULT: COMPLETE (8 segments x 4096 samples)
+tb/tb_board_compare.v:136: $finish called at 2796449746411 (1ps)

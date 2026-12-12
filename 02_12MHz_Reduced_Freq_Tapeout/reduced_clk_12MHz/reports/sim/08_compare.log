@@ -1,0 +1,41 @@
+segment          | design |  latency |  bitexact |   SNRin dB |  SNRout dB |    gain dB |  clipped
+--------------------------------------------------------------------------------------------------
+bypass           | ref    | 129(129) |       yes |      25.02 |      25.02 |       0.00 |        0
+bypass           | dft    |   17(17) |       yes |      25.06 |      25.06 |       0.00 |        0
+preset0_hard     | ref    | 129(129) |       yes |      25.10 |      25.10 |       0.00 |        0
+preset0_hard     | dft    |   17(17) |       yes |      25.11 |      25.11 |       0.00 |        0
+preset3_hard     | ref    | 129(129) |        no |      24.98 |      25.03 |       0.05 |        0
+preset3_hard     | dft    |   17(17) |        no |      24.99 |      25.03 |       0.05 |        0
+preset3_soft     | ref    | 129(129) |        no |      24.97 |      25.28 |       0.31 |        0
+preset3_soft     | dft    |   17(17) |        no |      24.96 |      25.22 |       0.26 |        0
+preset7_hard     | ref    | 129(129) |        no |      25.03 |      25.68 |       0.65 |        0
+preset7_hard     | dft    |   17(17) |        no |      25.04 |      25.08 |       0.04 |        0
+preset7_soft     | ref    | 129(129) |        no |      25.11 |      24.82 |      -0.30 |        0
+preset7_soft     | dft    |   17(17) |        no |      25.12 |      24.13 |      -0.99 |        0
+    NOTE: preset7_soft dft thresholding reduced SNR by 0.99 dB (algorithm/frame-size effect)
+fs_preset0       | ref    | 129(129) |       yes |      37.10 |      37.10 |       0.00 |        0
+fs_preset0       | dft    |   17(17) |       yes |      37.10 |      37.10 |       0.00 |        0
+fs_preset5_soft  | ref    | 129(129) |        no |      36.97 |      36.86 |      -0.10 |        0
+fs_preset5_soft  | dft    |   17(17) |        no |      36.98 |      36.92 |      -0.06 |        0
+
+Reduced vs reference output difference (aligned by each design's latency):
+  bypass           identical=100.0%  max|diff|=     0  rms diff=     0.00
+  preset0_hard     identical=100.0%  max|diff|=     0  rms diff=     0.00
+  preset3_hard     identical= 53.0%  max|diff|=   140  rms diff=    14.23
+  preset3_soft     identical= 35.4%  max|diff|=   163  rms diff=    19.10
+  preset7_hard     identical= 17.5%  max|diff|=   787  rms diff=    82.30
+  preset7_soft     identical= 10.1%  max|diff|=   739  rms diff=    93.24
+  fs_preset0       identical=100.0%  max|diff|=     0  rms diff=     0.00
+  fs_preset5_soft  identical= 58.6%  max|diff|=   319  rms diff=    27.92
+
+Integration equivalence: FPGA top (boolean_top_dft) vs pure ASIC RTL (speechasic + latch buffer):
+  bypass           4096 samples: BIT-EXACT
+  preset0_hard     4096 samples: BIT-EXACT
+  preset3_hard     4096 samples: BIT-EXACT
+  preset3_soft     4096 samples: BIT-EXACT
+  preset7_hard     4096 samples: BIT-EXACT
+  preset7_soft     4096 samples: BIT-EXACT
+  fs_preset0       4096 samples: BIT-EXACT
+  fs_preset5_soft  4096 samples: BIT-EXACT
+
+RESULT: PASS (0 failures)

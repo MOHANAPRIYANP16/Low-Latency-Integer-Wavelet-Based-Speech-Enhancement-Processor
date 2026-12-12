@@ -1,0 +1,4 @@
+rtl/asic/factory_test.v:13: warning: timescale for factory_test inherited from another file.
+rtl/asic/dsp_sequencer.v:16: ...: The inherited timescale is here.
+rtl/asic/speechasic.v:10: warning: timescale for speechasic inherited from another file.
+rtl/asic/se_asic_core.v:14: ...: The inherited timescale is here.

@@ -1,0 +1,60 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec  1 12:21:22 2026
+| Host         : DESKTOP-3082JNT running 64-bit major release  (build 9200)
+| Command      : report_clocks -file C:/Users/MOHAN/Downloads/Documents/projects/SCL_TAPEOUT/topv5_NOV28/reduce_before_working/reduced_clk_12MHz/reports/vivado/post_route_clocks.rpt
+| Design       : boolean_top_dft
+| Device       : 7s50-csga324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Report
+
+
+Attributes
+  P: Propagated
+  G: Generated
+  A: Auto-derived
+  R: Renamed
+  V: Virtual
+  I: Inverted
+  S: Pin phase-shifted with Latency mode
+
+Clock        Period(ns)  Waveform(ns)    Attributes  Sources
+sys_clk_pin  10.000      {0.000 5.000}   P           {clk_100m}
+clk12_raw    83.333      {0.000 41.667}  P,G,A       {u_clk/u_mmcm_12m/CLKOUT0}
+clkfb_raw    10.000      {0.000 5.000}   P,G,A       {u_clk/u_mmcm_12m/CLKFBOUT}
+
+
+====================================================
+Generated Clocks
+====================================================
+
+Generated Clock     : clk12_raw
+Master Source       : u_clk/u_mmcm_12m/CLKIN1
+Master Clock        : sys_clk_pin
+Edges               : {1 2 3}
+Edge Shifts(ns)     : {0.000 36.667 73.333}
+Generated Sources   : {u_clk/u_mmcm_12m/CLKOUT0}
+
+Generated Clock     : clkfb_raw
+Master Source       : u_clk/u_mmcm_12m/CLKIN1
+Master Clock        : sys_clk_pin
+Multiply By         : 1
+Generated Sources   : {u_clk/u_mmcm_12m/CLKFBOUT}
+
+
+
+====================================================
+User Uncertainty
+====================================================
+
+
+
+====================================================
+User Jitter
+====================================================
+
+

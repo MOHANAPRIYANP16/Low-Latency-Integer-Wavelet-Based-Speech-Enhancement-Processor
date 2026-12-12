@@ -1,0 +1,262 @@
+Reading timing models for corner max_ss_085C_4v50…
+Reading timing library for the 'max_ss_085C_4v50' corner at '/home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_max.lib'…
+Reading timing library for the 'max_ss_085C_4v50' corner at '/home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_max.lib'…
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_max.lib line 6269, prop group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_max.lib line 6284, tran group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_max.lib line 6289, prop group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_max.lib line 6304, tran group not in timing group.
+Reading timing models for corner min_ff_n20C_5v50…
+Reading timing library for the 'min_ff_n20C_5v50' corner at '/home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_min.lib'…
+Reading timing library for the 'min_ff_n20C_5v50' corner at '/home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_min.lib'…
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_min.lib line 6269, prop group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_min.lib line 6284, tran group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_min.lib line 6289, prop group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_min.lib line 6304, tran group not in timing group.
+Reading timing models for corner nom_tt_027C_5v00…
+Reading timing library for the 'nom_tt_027C_5v00' corner at '/home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_typ.lib'…
+Reading timing library for the 'nom_tt_027C_5v00' corner at '/home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib'…
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6268, prop group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6283, tran group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6288, prop group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6303, tran group not in timing group.
+Reading OpenROAD database at '/home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/33-scl-detailedplacement/speechasic.odb'…
+Reading design constraints file at '/home/navneet/Downloads/Tapeout/se_asic_factory_test/constraints/speechasic.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Configuring cts characterization…
++ configure_cts_characterization 
++ clock_tree_synthesis -buf_list BUFF00 -root_buf BUFF00 -clk_nets clk -sink_clustering_size 25 -sink_clustering_max_diameter 600 -sink_clustering_enable
+[INFO CTS-0050] Root buffer is BUFF00.
+[INFO CTS-0051] Sink buffer is BUFF00.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    BUFF00
+[INFO CTS-0049] Characterization buffer is BUFF00.
+[INFO CTS-0001] Running TritonCTS with user-specified clock roots: clk.
+[INFO CTS-0095] Net "clk" found.
+[INFO CTS-0011]  Clock net "clk" for macros has 1 sinks.
+[INFO CTS-0011]  Clock net "clk_regs" for registers has 567 sinks.
+[INFO CTS-0008] TritonCTS found 2 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 1.
+[INFO CTS-0029]  Macro  sinks will be clustered in groups of up to 4 and with maximum cluster diameter of 50.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 126750  dbu (126 um).
+[INFO CTS-0023]  Original sink region: [(181350, 1174050), (181350, 1174050)].
+[INFO CTS-0024]  Normalized sink region: [(1.43077, 9.26272), (1.43077, 9.26272)].
+[INFO CTS-0025]     Width:  0.0000.
+[INFO CTS-0026]     Height: 0.0000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 0.0000 X 0.0000
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 4.
+[INFO CTS-0035]  Number of sinks covered: 1.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_regs.
+[INFO CTS-0028]  Total number of sinks: 567.
+[INFO CTS-0029]  Register sinks will be clustered in groups of up to 4 and with maximum cluster diameter of 600.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 126750  dbu (126 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 4 and clustering diameter of 600.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 148.
+[INFO CTS-0024]  Normalized sink region: [(0.841026, 1.19901), (31.2872, 30.999)].
+[INFO CTS-0025]     Width:  30.4462.
+[INFO CTS-0026]     Height: 29.8000.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 74
+    Sub-region size: 15.2231 X 29.8000
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 37
+    Sub-region size: 15.2231 X 14.9000
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 19
+    Sub-region size: 7.6115 X 14.9000
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 10
+    Sub-region size: 7.6115 X 7.4500
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 5
+    Sub-region size: 3.8058 X 7.4500
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 6
+    Direction: Vertical
+    Sinks per sub-region: 3
+    Sub-region size: 3.8058 X 3.7250
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 4.
+[INFO CTS-0035]  Number of sinks covered: 148.
+[INFO CTS-0018]     Created 2 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 2 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 247 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 8.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 9.
+[INFO CTS-0015]     Created 247 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:50, 3:27, 4:133..
+[INFO CTS-0017]     Max level of the clock tree: 6.
+[INFO CTS-0124] Clock net "clk"
+[INFO CTS-0125]  Sinks 1
+[INFO CTS-0098] Clock net "clk_regs"
+[INFO CTS-0099]  Sinks 622
+[INFO CTS-0100]  Leaf buffers 146
+[INFO CTS-0101]  Average sink wire length 3624.52 um
+[INFO CTS-0102]  Path depth 8 - 9
+[INFO CTS-0207]  Dummy loads inserted 55
+[INFO CTS-0033] Balancing latency for clock 
+[INFO CTS-0036]  inserted 0 delay buffers
+[INFO RSZ-0058] Using max wire length 34715um.
+[INFO] Buffered high-fanout net _0009_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _0679_ L0 (19 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _0691_ L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _0709_ L0 (13 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _0813_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _0852_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _0853_ L0 (60 sinks) -> 8 BUFF00
+[INFO] Buffered high-fanout net _0855_ L0 (43 sinks) -> 6 BUFF00
+[INFO] Buffered high-fanout net _0860_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _0861_ L0 (25 sinks) -> 4 BUFF00
+[INFO] Buffered high-fanout net _0989_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1017_ L0 (19 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1025_ L0 (41 sinks) -> 6 BUFF00
+[INFO] Buffered high-fanout net _1031_ L0 (31 sinks) -> 4 BUFF00
+[INFO] Buffered high-fanout net _1036_ L0 (20 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1040_ L0 (34 sinks) -> 5 BUFF00
+[INFO] Buffered high-fanout net _1041_ L0 (14 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _1066_ L0 (18 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1073_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1074_ L0 (14 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _1075_ L0 (32 sinks) -> 4 BUFF00
+[INFO] Buffered high-fanout net _1118_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1120_ L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _1275_ L0 (15 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _1279_ L0 (13 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _1424_ L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _1425_ L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _1500_ L0 (34 sinks) -> 5 BUFF00
+[INFO] Buffered high-fanout net _1503_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1506_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1508_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1510_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1511_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1512_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1515_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1516_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1517_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1518_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1519_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1520_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1521_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1522_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1523_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1762_ L0 (22 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1763_ L0 (18 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1785_ L0 (18 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1926_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1944_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1971_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _1990_ L0 (27 sinks) -> 4 BUFF00
+[INFO] Buffered high-fanout net _2028_ L0 (34 sinks) -> 5 BUFF00
+[INFO] Buffered high-fanout net _2062_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _2081_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _2099_ L0 (18 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _2117_ L0 (17 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _2263_ L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _2265_ L0 (15 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _2319_ L0 (24 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _2713_ L0 (15 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _3025_ L0 (18 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net _3028_ L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _3045_ L0 (33 sinks) -> 5 BUFF00
+[INFO] Buffered high-fanout net _3049_ L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _3052_ L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net _3138_ L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net core_rst_n_out L0 (497 sinks) -> 63 BUFF00
+[INFO] Buffered high-fanout net core_rst_n_out L1 (63 sinks) -> 8 BUFF00
+[INFO] Buffered high-fanout net u_core.buf_rd_data\[0\] L0 (14 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.buf_rd_data\[16\] L0 (46 sinks) -> 6 BUFF00
+[INFO] Buffered high-fanout net u_core.buf_rd_data\[1\] L0 (13 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[0\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[10\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[11\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[12\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[13\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[14\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[15\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[16\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[1\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[2\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[3\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[4\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[5\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[6\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[7\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[8\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.mux_buf_wr_data\[9\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.rx_raw_valid L0 (25 sinks) -> 4 BUFF00
+[INFO] Buffered high-fanout net u_core.u_dsp_sequencer.cyc\[0\] L0 (16 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.u_dsp_sequencer.cyc\[1\] L0 (14 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.u_dsp_sequencer.cyc\[2\] L0 (13 sinks) -> 2 BUFF00
+[INFO] Buffered high-fanout net u_core.u_dsp_sequencer.pred_en L0 (23 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net u_core.u_dsp_sequencer.state\[4\] L0 (31 sinks) -> 4 BUFF00
+[INFO] Buffered high-fanout net u_core.u_dsp_sequencer.u_lifting_alu.u1_valid L0 (20 sinks) -> 3 BUFF00
+[INFO] Buffered high-fanout net u_core.u_dsp_sequencer.u_lifting_alu.upd_en L0 (28 sinks) -> 4 BUFF00
+[INFO] Buffered high-fanout net u_factory_test.rs1 L0 (51 sinks) -> 7 BUFF00
+[INFO] Buffered high-fanout net u_factory_test.slot\[0\] L0 (13 sinks) -> 2 BUFF00
++ detailed_placement -max_displacement  1000 300 
+Placement Analysis
+---------------------------------
+total displacement      21239.1 u
+average displacement        4.6 u
+max displacement           96.4 u
+original HPWL         1728548.4 u
+legalized HPWL        1760357.4 u
+delta HPWL                    2 %
+
+[INFO DPL-0020] Mirrored 1841 instances
+[INFO DPL-0021] HPWL before          1760357.4 u
+[INFO DPL-0022] HPWL after           1730299.7 u
+[INFO DPL-0023] HPWL delta               -1.7 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 1310 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Buffer                                  351  138806.46
+  Clock buffer                            292  115474.32
+  Inverter                                452  134060.94
+  Clock inverter                           13    4350.06
+  Sequential cell                         839 1492070.58
+  Multi-Input combinational cell         2714 1696622.26
+  Total                                  4661 3581384.62
+Writing OpenROAD database to '/home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/34-scl-cts/speechasic.odb'…
+Writing netlist to '/home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/34-scl-cts/speechasic.nl.v'…
+Writing powered netlist to '/home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/34-scl-cts/speechasic.pnl.v'…
+Writing layout to '/home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/34-scl-cts/speechasic.def'…
+Writing timing constraints to '/home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/34-scl-cts/speechasic.sdc'…
+%OL_CREATE_REPORT cts.rpt
+Total number of Clock Roots: 2.
+Total number of Buffers Inserted: 249.
+Total number of Clock Subnets: 249.
+Total number of Sinks: 568.
+Cells used:
+  BUFF00: 250
+Dummys used:
+  BUFF00: 42
+  INVR00: 8
+  INVR03: 5
+%OL_END_REPORT

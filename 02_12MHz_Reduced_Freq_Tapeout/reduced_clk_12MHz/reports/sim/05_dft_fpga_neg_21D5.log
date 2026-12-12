@@ -1,0 +1,11 @@
+[DFT] run 1: TEST_DONE after 24525 us, sig=34d4 GOLDEN=21d5 TEST_PASS=0
+[DFT] run 1: TEST_SO serial readout = 34d4 (matches MISR)
+[DFT] normal mode: TEST_DONE/TEST_PASS cleared
+[DFT] normal mode: BCLK running (75 edges / 100 us)
+[DFT] run 2: TEST_DONE after 24525 us, sig=34d4 GOLDEN=21d5 TEST_PASS=0
+[DFT] run 2: TEST_SO serial readout = 34d4 (matches MISR)
+[DFT] run 3: TEST_DONE after 24525 us, sig=34d4 GOLDEN=21d5 TEST_PASS=0
+[DFT] run 3: TEST_SO serial readout = 34d4 (matches MISR)
+[DFT] FINDING: GOLDEN=21d5 != signature 34d4 -> TEST_PASS stays 0 (3 runs)
+[DFT] RESULT: LOGIC PASS / GOLDEN MISMATCH
+tb/tb_speechasic_dft.v:110: $finish called at 74373803319 (1ps)

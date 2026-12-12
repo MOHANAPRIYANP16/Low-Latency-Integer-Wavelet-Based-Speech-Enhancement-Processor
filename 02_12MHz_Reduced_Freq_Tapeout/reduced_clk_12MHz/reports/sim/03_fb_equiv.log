@@ -1,0 +1,3 @@
+[FB_EQ] checks=200002 read-during-write-same-addr=29496 errors=0
+[FB_EQ] RESULT: PASS
+tb/tb_fb_equiv.v:68: $finish called at 16668508347 (1ps)

@@ -1,0 +1,21 @@
+# Vivado intermediate & temporary directories
+*.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.jou
+vivado*.log
+vivado*.backup.*
+dfx_runtime.txt
+clockInfo.txt
+
+# Simulation build artifacts
+*.vvp
+sim/out/
+sim/work/
+
+# Python cache
+__pycache__/
+*.pyc

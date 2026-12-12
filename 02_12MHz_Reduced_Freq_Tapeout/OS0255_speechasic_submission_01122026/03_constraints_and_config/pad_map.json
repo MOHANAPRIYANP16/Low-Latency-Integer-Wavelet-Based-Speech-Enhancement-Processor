@@ -1,0 +1,24 @@
+{
+  "offset_um": 450,
+  "pad_swaps": {},
+  "signal_assignments": [
+    ["N", 1400, 30, "SPAD00",  "rst_n"],
+    ["N", 1050, 31, "ASPAD00", "bclk"],
+    ["N", 2450, 28, "SPAD00",  "sd_in"],
+    ["N", 2100, 29, "ASPAD00", "ws"],
+    ["N", 700,  32, "SPAD00",  "clk"],
+    ["N", 2800, 27, "ASPAD00", "sd_out"],
+    ["S", 700,  2,  "SPAD00",  "thr_sel[0]"],
+    ["S", 1400, 4,  "SPAD00",  "thr_sel[1]"],
+    ["S", 2450, 6,  "SPAD00",  "thr_sel[2]"],
+    ["S", 3500, 8,  "SPAD00",  "soft_hard"],
+    ["S", 4200, 10, "SPAD00",  "bypass"],
+    ["E", 350,  12, "SPAD00",  "test_en"],
+    ["E", 700,  13, "ASPAD00", "test_done"],
+    ["E", 1400, 15, "ASPAD00", "test_pass"],
+    ["E", 2450, 17, "ASPAD00", "test_so"],
+    ["E", 3500, 19, "ASPAD00", "audio_l_pwm"],
+    ["E", 4200, 21, "ASPAD00", "audio_r_pwm"],
+    ["W", 4200, 35, "ASPAD00", "status_led"]
+  ]
+}

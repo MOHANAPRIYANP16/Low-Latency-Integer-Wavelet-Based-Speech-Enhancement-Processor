@@ -1,0 +1,51 @@
+152. Printing statistics.
+
+=== speechasic ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     4580        - wires
+     4582        - wire bits
+      908        - public wires
+      910        - public wire bits
+       16        - ports
+       18        - port bits
+     4006 1.12E+04 cells
+      158   368.14   ADNR00
+       97      194   AND200
+       41    95.53   AND300
+       11    29.37   AND400
+        6       18   AND500
+      233   622.11   AOI400
+        1     1.33   BUFF00
+      540   3958.2   DFCL11
+       17    90.61   DFFL11
+       10     73.3   DFPR11
+      452      452   INVR00
+      272   905.76   LTCH11
+      397  1059.99   MX2100
+      546   726.18   NND200
+       93      186   NND300
+       42    97.86   NND400
+       23    61.41   NND500
+        1     4.33   NND600
+      370    492.1   NOR200
+       44       88   NOR300
+        7    18.69   NOR400
+        1        4   NOR500
+        2    10.74   NOR600
+      120    279.6   OAI400
+      106   177.02   OR2100
+       43   100.19   OR3100
+        3     9.99   OR4100
+      209      418   ORND00
+        2     0.66   VDDCON
+        1     0.33   VSSCON
+       97   355.99   XNR200
+       40    146.8   XOR200
+       21   153.93   XOR300
+
+   Chip area for module '\speechasic': 11200.160000
+     of which used for sequential elements: 4122.110000 (36.80%)
+

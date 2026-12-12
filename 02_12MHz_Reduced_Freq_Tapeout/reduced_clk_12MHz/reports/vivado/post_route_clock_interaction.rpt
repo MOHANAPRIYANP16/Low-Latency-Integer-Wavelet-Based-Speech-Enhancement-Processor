@@ -1,0 +1,23 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec  1 12:21:21 2026
+| Host         : DESKTOP-3082JNT running 64-bit major release  (build 9200)
+| Command      : report_clock_interaction -file C:/Users/MOHAN/Downloads/Documents/projects/SCL_TAPEOUT/topv5_NOV28/reduce_before_working/reduced_clk_12MHz/reports/vivado/post_route_clock_interaction.rpt
+| Design       : boolean_top_dft
+| Device       : 7s50-csga324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Interaction Report
+
+Clock Interaction Table
+-----------------------
+
+                            WNS                            TNS Failing  TNS Total    WNS Path         Clock-Pair           Inter-Clock  
+From Clock    To Clock      Clock Edges  WNS(ns)  TNS(ns)    Endpoints    Endpoints  Requirement(ns)  Classification       Constraints  
+------------  ------------  -----------  -------  -------  -----------  -----------  ---------------  -------------------  -----------  
+clk12_raw     clk12_raw     rise - rise    58.21     0.00            0         1747            83.33  Clean                Timed        
+
+

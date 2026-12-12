@@ -1,0 +1,39 @@
+Reading timing models for corner nom_tt_027C_5v00…
+Reading timing library for the 'nom_tt_027C_5v00' corner at '/home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_typ.lib'…
+Reading timing library for the 'nom_tt_027C_5v00' corner at '/home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib'…
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6268, prop group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6283, tran group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6288, prop group not in timing group.
+[WARNING STA-1255] /home/navneet/.ciel/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6303, tran group not in timing group.
+Reading OpenROAD database at '/home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/55-odb-cellfrequencytables/speechasic.odb'…
+Reading design constraints file at '/home/navneet/Downloads/Tapeout/se_asic_factory_test/constraints/speechasic.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Using voltage extracted from lib (5.0V) for power nets and 0V for ground nets…
+%OL_CREATE_REPORT irdrop.rpt
++ analyze_power_grid -net VDD -voltage_file /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/58-scl-irdropreport/net-VDD.csv
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : nom_tt_027C_5v00
+Total power      : 2.93e-02 W
+Supply voltage   : 5.00e+00 V
+Worstcase voltage: 5.00e+00 V
+Average voltage  : 5.00e+00 V
+Average IR drop  : 2.05e-04 V
+Worstcase IR drop: 5.99e-04 V
+Percentage drop  : 0.01 %
+######################################
++ analyze_power_grid -net GROUND -voltage_file /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/58-scl-irdropreport/net-GROUND.csv
+[INFO PSM-0040] All shapes on net GROUND are connected.
+########## IR report #################
+Net              : GROUND
+Corner           : nom_tt_027C_5v00
+Total power      : 2.93e-02 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 6.13e-04 V
+Average voltage  : 1.92e-04 V
+Average IR drop  : 1.92e-04 V
+Worstcase IR drop: 6.13e-04 V
+Percentage drop  : 0.01 %
+######################################
+%OL_END_REPORT

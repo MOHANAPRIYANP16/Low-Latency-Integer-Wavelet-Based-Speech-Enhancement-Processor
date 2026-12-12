@@ -1,0 +1,10 @@
+[DFT] run 1: TEST_DONE after 24525 us, sig=34d4 GOLDEN=34d4 TEST_PASS=1
+[DFT] run 1: TEST_SO serial readout = 34d4 (matches MISR)
+[DFT] normal mode: TEST_DONE/TEST_PASS cleared
+[DFT] normal mode: BCLK running (75 edges / 100 us)
+[DFT] run 2: TEST_DONE after 24525 us, sig=34d4 GOLDEN=34d4 TEST_PASS=1
+[DFT] run 2: TEST_SO serial readout = 34d4 (matches MISR)
+[DFT] run 3: TEST_DONE after 24525 us, sig=34d4 GOLDEN=34d4 TEST_PASS=1
+[DFT] run 3: TEST_SO serial readout = 34d4 (matches MISR)
+[DFT] RESULT: PASS
+tb/tb_speechasic_dft.v:110: $finish called at 74373803319 (1ps)

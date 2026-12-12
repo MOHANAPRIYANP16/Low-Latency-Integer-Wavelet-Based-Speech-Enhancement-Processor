@@ -1,0 +1,34 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec  1 12:21:21 2026
+| Host         : DESKTOP-3082JNT running 64-bit major release  (build 9200)
+| Command      : report_cdc -details -file C:/Users/MOHAN/Downloads/Documents/projects/SCL_TAPEOUT/topv5_NOV28/reduce_before_working/reduced_clk_12MHz/reports/vivado/post_route_cdc.rpt
+| Design       : boolean_top_dft
+| Device       : 7s50-csga324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID     Severity  Count  Description
+-----  --------  -----  -------------------------------------------------------
+CDC-3  Info          7  1-bit synchronized with ASYNC_REG property
+CDC-9  Info          1  Asynchronous reset synchronized with ASYNC_REG property
+
+Source Clock: input port clock
+Destination Clock: clk12_raw
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                              Depth  Exception   Source (From)  Destination (To)
+---  -----  --------  -------------------------------------------------------  -----  ----------  -------------  --------------------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  sw[5]          u_chip/u_core/byp_sync_0_reg/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  sw[3]          u_chip/u_core/sh_sync_0_reg/D
+  3  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  sw[0]          u_chip/u_core/thr_sync_0_reg[0]/D
+  4  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  sw[1]          u_chip/u_core/thr_sync_0_reg[1]/D
+  5  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  sw[2]          u_chip/u_core/thr_sync_0_reg[2]/D
+  6  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  pmoda_sd_in    u_chip/u_core/u_i2s_rx/sd_sync_0_reg/D
+  7  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  sw[7]          u_chip/u_factory_test/te_reg[0]/D
+  8  CDC-9  Info      Asynchronous reset synchronized with ASYNC_REG property      3  False Path  btn0           u_rst/s0_reg/CLR
+

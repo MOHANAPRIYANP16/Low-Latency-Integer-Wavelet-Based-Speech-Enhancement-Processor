@@ -1,0 +1,835 @@
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/speechasic.v:95:10: Instance pin connected by name with empty reference: 'thr_sel_lat_out'
+   95 |         .thr_sel_lat_out       (),
+      |          ^~~~~~~~~~~~~~~
+                          ... For warning description see https://verilator.org/warn/PINCONNECTEMPTY?v=5.044
+                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and lint_on around source to disable this message.
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/speechasic.v:96:10: Instance pin connected by name with empty reference: 'soft_hard_lat_out'
+   96 |         .soft_hard_lat_out     (),
+      |          ^~~~~~~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/speechasic.v:97:10: Instance pin connected by name with empty reference: 'comfort_floor_lat_out'
+   97 |         .comfort_floor_lat_out (),
+      |          ^~~~~~~~~~~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/speechasic.v:98:10: Instance pin connected by name with empty reference: 'bypass_lat_out'
+   98 |         .bypass_lat_out        (),
+      |          ^~~~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/speechasic.v:99:10: Instance pin connected by name with empty reference: 'auto_track_lat_out'
+   99 |         .auto_track_lat_out    (),
+      |          ^~~~~~~~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/speechasic.v:100:10: Instance pin connected by name with empty reference: 'vad_speech_active'
+  100 |         .vad_speech_active     ()
+      |          ^~~~~~~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:327:18: Instance pin connected by name with empty reference: 'noise_floor_d2'
+  327 |                 .noise_floor_d2    (),
+      |                  ^~~~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:328:18: Instance pin connected by name with empty reference: 'noise_floor_d3'
+  328 |                 .noise_floor_d3    ()
+      |                  ^~~~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/se_asic_core.v:310:10: Instance pin connected by name with empty reference: 'auto_lambda_d1'
+  310 |         .auto_lambda_d1    (),
+      |          ^~~~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/se_asic_core.v:311:10: Instance pin connected by name with empty reference: 'auto_lambda_d2'
+  311 |         .auto_lambda_d2    (),
+      |          ^~~~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/se_asic_core.v:312:10: Instance pin connected by name with empty reference: 'auto_lambda_d3'
+  312 |         .auto_lambda_d3    (),
+      |          ^~~~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/se_asic_core.v:313:10: Instance pin connected by name with empty reference: 'noise_floor_d1'
+  313 |         .noise_floor_d1    (),
+      |          ^~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module ADNR00(OUT1, IN1, IN2, IN3);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+                       ... For warning description see https://verilator.org/warn/TIMESCALEMOD?v=5.044
+                       ... Use "/* verilator lint_off TIMESCALEMOD */" and lint_on around source to disable this message.
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module ADR100(SOUT, COUT, A, B, CIN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:27:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   27 | module AND200(OUT1, IN1, IN2);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:36:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   36 | module AND201(OUT1, IN1, IN2);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:45:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   45 | module AND300(OUT1, IN1, IN2, IN3);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:56:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   56 | module AND400(OUT1, IN1, IN2, IN3, IN4);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:69:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   69 | module AND500(OUT1, IN1, IN2, IN3, IN4, IN5);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:84:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   84 | module AOI400(OUT1, IN1, IN2, IN3, IN4);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:97:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   97 | module BPT101(CORE1, PAD, CORE, IO);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:108:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  108 | module BPT102(CORE1, PAD, CORE, IO);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:119:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  119 | module BPT103(CORE1, PAD, CORE, IO);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:130:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  130 | module BPT201(CORE1, PAD, CORE, IO);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:141:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  141 | module BPT202(CORE1, PAD, CORE, IO);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:152:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  152 | module BPT301(CORE1, PAD, CORE, IO);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:163:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  163 | module BPT302(CORE1, PAD, CORE, IO);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:174:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  174 | module BUFF00(OUT1, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:181:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  181 | module CDRI00(CLK, CLKB, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:190:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  190 | module CDRI01(CLK, CLKB, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:199:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  199 | module DC2400(OUT0, OUT1, OUT2, OUT3, A0, A1, EN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:216:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  216 | module DELY00(OUT1, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:223:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  223 | module DFCL11(Q, QB, D, CLR, C);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:236:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  236 | module DFFL11(Q, QB, D, C);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:247:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  247 | module DFPC11(Q, QB, D, PRB, CLR, C);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:262:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  262 | module DFPR11(Q, QB, D, PRB, C);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:275:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  275 | module INVR00(OUT1, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:282:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  282 | module INVR01(OUT1, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:289:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  289 | module INVR02(OUT1, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:296:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  296 | module INVR03(OUT1, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:303:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  303 | module INVR04(OUT1, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:310:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  310 | module INVR05(OUT1, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:317:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  317 | module IPAD00(OUT1, PADIN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:324:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  324 | module IPPD00(OUT1, PADIN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:331:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  331 | module IPPU00(OUT1, PADIN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:338:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  338 | module IPSH00(OUT1, PADIN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:345:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  345 | module LTCH11(Q, QB, D, C);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:356:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  356 | module LTCL11(Q, QB, D, CLR, C);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:369:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  369 | module LTPC11(Q, QB, D, CLR, PRB, C);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:384:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  384 | module LTPR11(Q, QB, D, PRB, C);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:397:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  397 | module MX2100(OUT1, D0, D1, S);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:408:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  408 | module MX4100(OUT1, D0, D1, D2, D3, S0, S1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:425:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  425 | module NND200(OUT1, IN1, IN2);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:434:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  434 | module NND201(OUT1, IN1, IN2);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:443:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  443 | module NND300(OUT1, IN1, IN2, IN3);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:454:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  454 | module NND400(OUT1, IN1, IN2, IN3, IN4);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:467:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  467 | module NND500(OUT1, IN1, IN2, IN3, IN4, IN5);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:482:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  482 | module NND600(OUT1, IN1, IN2, IN3, IN4, IN5, IN6);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:499:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  499 | module NND700(OUT1, IN1, IN2, IN3, IN4, IN5, IN6, IN7);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:518:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  518 | module NOR200(OUT1, IN1, IN2);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:527:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  527 | module NOR201(OUT1, IN1, IN2);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:536:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  536 | module NOR300(OUT1, IN1, IN2, IN3);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:547:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  547 | module NOR400(OUT1, IN1, IN2, IN3, IN4);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:560:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  560 | module NOR500(OUT1, IN1, IN2, IN3, IN4, IN5);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:575:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  575 | module NOR600(OUT1, IN1, IN2, IN3, IN4, IN5, IN6);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:592:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  592 | module NOR700(OUT1, IN1, IN2, IN3, IN4, IN5, IN6, IN7);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:611:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  611 | module OAI400(OUT1, IN1, IN2, IN3, IN4);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:624:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  624 | module OR2100(OUT1, IN1, IN2);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:633:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  633 | module OR2101(OUT1, IN1, IN2);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:642:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  642 | module OR3100(OUT1, IN1, IN2, IN3);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:653:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  653 | module OR4100(OUT1, IN1, IN2, IN3, IN4);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:666:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  666 | module ORND00(OUT1, IN1, IN2, IN3);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:677:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  677 | module OTPD01(PAD, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:684:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  684 | module OTPD02(PAD, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:691:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  691 | module OTPD03(PAD, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:698:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  698 | module OTPD04(PAD, IN1);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:705:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  705 | module OTTR01(PAD, IN1, EN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:714:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  714 | module OTTR02(PAD, IN1, EN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:723:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  723 | module OTTR03(PAD, IN1, EN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:732:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  732 | module SPAD00(OUT1, PADIN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:739:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  739 | module TBUF00(OUT1, IN1, EN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:748:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  748 | module TBUF01(OUT1, IN1, EN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:757:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  757 | module TINV00(OUT1, IN1, EN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:766:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  766 | module TINV01(OUT1, IN1, EN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:775:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  775 | module TRAN00(OUT1, IN1, EN);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:784:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  784 | module VDDCON(TIEHI);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:789:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  789 | module VSSCON(TIELO);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:794:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  794 | module XNR200(OUT1, IN1, IN2);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:803:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  803 | module XOR200(OUT1, IN1, IN2);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/runs/speechasic_12mhz/tmp/6e972b24c1f940e8840075a0fd8c7242.bb.v:812:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  812 | module XOR300(OUT1, IN1, IN2, IN3);
+      |        ^~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/speechasic.v:10:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   10 | module speechasic #(
+      |        ^~~~~~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-TIMESCALEMOD: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/factory_test.v:13:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   13 | module factory_test #(
+      |        ^~~~~~~~~~~~
+                       /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/clk_gen.v:13:8: ... Location of module with timescale
+   13 | module clk_gen (
+      |        ^~~~~~~
+%Warning-WIDTHEXPAND: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/lifting_alu.v:105:70: Operator ADD expects 21 bits on the LHS, but LHS's REPLICATE generates 19 bits.
+                                                                                                   : ... note: In instance 'speechasic.u_core.u_dsp_sequencer.u_lifting_alu'
+  105 |                 u1_sum_d  <= {{2{upd_ref0[DATA_WIDTH-1]}}, upd_ref0} +
+      |                                                                      ^
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.044
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/lifting_alu.v:105:70: Operator ADD expects 21 bits on the RHS, but RHS's REPLICATE generates 19 bits.
+                                                                                                   : ... note: In instance 'speechasic.u_core.u_dsp_sequencer.u_lifting_alu'
+  105 |                 u1_sum_d  <= {{2{upd_ref0[DATA_WIDTH-1]}}, upd_ref0} +
+      |                                                                      ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/lifting_alu.v:105:27: Operator ASSIGNDLY expects 19 bits on the Assign RHS, but Assign RHS's ADD generates 21 bits.
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer.u_lifting_alu'
+  105 |                 u1_sum_d  <= {{2{upd_ref0[DATA_WIDTH-1]}}, upd_ref0} +
+      |                           ^~
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.044
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:170:29: Operator ASSIGNW expects 7 bits on the Assign RHS, but Assign RHS's REPLICATE generates 8 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  170 |     wire [6:0] fwd_d_wr_idx = {cyc[7:1] - 7'd2, 1'b1};        
+      |                             ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:171:29: Operator ASSIGNW expects 7 bits on the Assign RHS, but Assign RHS's REPLICATE generates 8 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  171 |     wire [6:0] fwd_s_wr_idx = {cyc[7:1] - 7'd4, 1'b0};        
+      |                             ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:176:29: Operator ASSIGNW expects 7 bits on the Assign RHS, but Assign RHS's REPLICATE generates 8 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  176 |     wire [6:0] inv_e_wr_idx = {cyc[7:1] - 7'd2, 1'b0};        
+      |                             ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:177:29: Operator ASSIGNW expects 7 bits on the Assign RHS, but Assign RHS's REPLICATE generates 8 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  177 |     wire [6:0] inv_o_wr_idx = {cyc[7:1] - 7'd4, 1'b1};        
+      |                             ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:195:34: Operator ASSIGN expects 4 bits on the Assign RHS, but Assign RHS's REPLICATE generates 5 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  195 |                     thr_addr_map = {idx[3:0], 1'b1};        
+      |                                  ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:197:34: Operator ASSIGN expects 4 bits on the Assign RHS, but Assign RHS's REPLICATE generates 5 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  197 |                     thr_addr_map = {idx[2:0], 2'b10};       
+      |                                  ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:199:34: Operator ASSIGN expects 4 bits on the Assign RHS, but Assign RHS's REPLICATE generates 5 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  199 |                     thr_addr_map = {idx[1:0], 3'b100};      
+      |                                  ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:194:25: Selection index out of range: 4:4 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  194 |                 if (!idx[4])
+      |                         ^
+                   ... For warning description see https://verilator.org/warn/SELRANGE?v=5.044
+                   ... Use "/* verilator lint_off SELRANGE */" and lint_on around source to disable this message.
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:202:40: Extracting 5 bits from only 4 bit number
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  202 |                     thr_addr_map = {idx[4:0], 1'b1};        
+      |                                        ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:202:40: Selection index out of range: 4:0 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  202 |                     thr_addr_map = {idx[4:0], 1'b1};        
+      |                                        ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:202:34: Operator ASSIGN expects 4 bits on the Assign RHS, but Assign RHS's REPLICATE generates 6 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  202 |                     thr_addr_map = {idx[4:0], 1'b1};        
+      |                                  ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:204:34: Operator ASSIGN expects 4 bits on the Assign RHS, but Assign RHS's REPLICATE generates 6 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  204 |                     thr_addr_map = {idx[3:0], 2'b10};       
+      |                                  ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:206:34: Operator ASSIGN expects 4 bits on the Assign RHS, but Assign RHS's REPLICATE generates 6 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  206 |                     thr_addr_map = {idx[2:0], 3'b100};      
+      |                                  ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:203:30: Selection index out of range: 4:4 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  203 |                 else if (!idx[4])
+      |                              ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:201:25: Selection index out of range: 5:5 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  201 |                 if (!idx[5])
+      |                         ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:209:40: Extracting 6 bits from only 4 bit number
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  209 |                     thr_addr_map = {idx[5:0], 1'b1};        
+      |                                        ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:209:40: Selection index out of range: 5:0 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  209 |                     thr_addr_map = {idx[5:0], 1'b1};        
+      |                                        ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:209:34: Operator ASSIGN expects 4 bits on the Assign RHS, but Assign RHS's REPLICATE generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  209 |                     thr_addr_map = {idx[5:0], 1'b1};        
+      |                                  ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:211:40: Extracting 5 bits from only 4 bit number
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  211 |                     thr_addr_map = {idx[4:0], 2'b10};       
+      |                                        ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:211:40: Selection index out of range: 4:0 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  211 |                     thr_addr_map = {idx[4:0], 2'b10};       
+      |                                        ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:211:34: Operator ASSIGN expects 4 bits on the Assign RHS, but Assign RHS's REPLICATE generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  211 |                     thr_addr_map = {idx[4:0], 2'b10};       
+      |                                  ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:213:34: Operator ASSIGN expects 4 bits on the Assign RHS, but Assign RHS's REPLICATE generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  213 |                     thr_addr_map = {idx[3:0], 3'b100};      
+      |                                  ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:210:30: Selection index out of range: 5:5 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  210 |                 else if (!idx[5])
+      |                              ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:208:25: Selection index out of range: 6:6 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  208 |                 if (!idx[6])
+      |                         ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:226:25: Selection index out of range: 4:4 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  226 |                 if (!idx[4])      thr_band_map = 2'b01;
+      |                         ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:231:30: Selection index out of range: 4:4 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  231 |                 else if (!idx[4]) thr_band_map = 2'b10;
+      |                              ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:230:25: Selection index out of range: 5:5 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  230 |                 if (!idx[5])      thr_band_map = 2'b01;
+      |                         ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:235:30: Selection index out of range: 5:5 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  235 |                 else if (!idx[5]) thr_band_map = 2'b10;
+      |                              ^
+%Warning-SELRANGE: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:234:25: Selection index out of range: 6:6 outside 3:0
+                                                                                                  : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  234 |                 if (!idx[6])      thr_band_map = 2'b01;
+      |                         ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:455:45: Operator ASSIGNDLY expects 4 bits on the Assign RHS, but Assign RHS's CONST '7'h0' generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  455 |                                 buf_rd_addr <= 7'd0;  
+      |                                             ^~
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:499:44: Operator FUNCREF 'mul_stride' expects 4 bits on the Function Argument, but Function Argument's VARREF 'fwd_d_wr_idx' generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  499 |                             buf_wr_addr <= mul_stride(fwd_d_wr_idx, stride);
+      |                                            ^~~~~~~~~~
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:503:44: Operator FUNCREF 'mul_stride' expects 4 bits on the Function Argument, but Function Argument's VARREF 'fwd_s_wr_idx' generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  503 |                             buf_wr_addr <= mul_stride(fwd_s_wr_idx, stride);
+      |                                            ^~~~~~~~~~
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:513:49: Operator ASSIGNDLY expects 4 bits on the Assign RHS, but Assign RHS's CONST '7'h0' generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  513 |                                     buf_rd_addr <= 7'd0;
+      |                                                 ^~
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:517:49: Operator ASSIGNDLY expects 4 bits on the Assign RHS, but Assign RHS's CONST '7'h0' generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  517 |                                     buf_rd_addr <= 7'd0;
+      |                                                 ^~
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:521:49: Operator ASSIGNDLY expects 4 bits on the Assign RHS, but Assign RHS's CONST '7'h1' generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  521 |                                     buf_rd_addr <= 7'd1;  
+      |                                                 ^~
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:592:44: Operator FUNCREF 'mul_stride' expects 4 bits on the Function Argument, but Function Argument's VARREF 'inv_e_wr_idx' generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  592 |                             buf_wr_addr <= mul_stride(inv_e_wr_idx, stride);
+      |                                            ^~~~~~~~~~
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:596:44: Operator FUNCREF 'mul_stride' expects 4 bits on the Function Argument, but Function Argument's VARREF 'inv_o_wr_idx' generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  596 |                             buf_wr_addr <= mul_stride(inv_o_wr_idx, stride);
+      |                                            ^~~~~~~~~~
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:607:45: Operator ASSIGNDLY expects 4 bits on the Assign RHS, but Assign RHS's CONST '7'h0' generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  607 |                                 buf_rd_addr <= 7'd0;
+      |                                             ^~
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:610:45: Operator ASSIGNDLY expects 4 bits on the Assign RHS, but Assign RHS's CONST '7'h0' generates 7 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  610 |                                 buf_rd_addr <= 7'd0;
+      |                                             ^~
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/i2s_tx.v:34:25: Operator ASSIGN expects 16 bits on the Assign RHS, but Assign RHS's CONST '18'sh7fff' generates 18 bits.
+                                                                                            : ... note: In instance 'speechasic.u_core.u_i2s_tx'
+   34 |             clamped_val = 18'sd32767;
+      |                         ^
+%Warning-WIDTHTRUNC: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/i2s_tx.v:36:25: Operator ASSIGN expects 16 bits on the Assign RHS, but Assign RHS's NEGATE generates 18 bits.
+                                                                                            : ... note: In instance 'speechasic.u_core.u_i2s_tx'
+   36 |             clamped_val = -18'sd32768;
+      |                         ^
+%Warning-WIDTHEXPAND: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/i2s_tx.v:35:33: Operator LTS expects 18 bits on the LHS, but LHS's VARREF 'tx_data_19' generates 17 bits.
+                                                                                             : ... note: In instance 'speechasic.u_core.u_i2s_tx'
+   35 |         end else if (tx_data_19 < -18'sd32768) begin
+      |                                 ^
+%Warning-WIDTHEXPAND: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/i2s_tx.v:33:24: Operator GTS expects 18 bits on the LHS, but LHS's VARREF 'tx_data_19' generates 17 bits.
+                                                                                             : ... note: In instance 'speechasic.u_core.u_i2s_tx'
+   33 |         if (tx_data_19 > 18'sd32767) begin
+      |                        ^
+%Warning-WIDTHEXPAND: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/se_asic_core.v:276:32: Operator EQ expects 32 or 5 bits on the LHS, but LHS's VARREF 'sample_idx' generates 4 bits.
+                                                                                                    : ... note: In instance 'speechasic.u_core'
+  276 |                 if (sample_idx == (16 - 1)) begin
+      |                                ^~
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/se_asic_core.v:111:15: Signal is not used: 'dc_block_lat'
+                                                                                                     : ... note: In instance 'speechasic.u_core'
+  111 |     reg       dc_block_lat;
+      |               ^~~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.044
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/se_asic_core.v:126:16: Signal is not used: 'sample_start'
+                                                                                                     : ... note: In instance 'speechasic.u_core'
+  126 |     wire       sample_start;
+      |                ^~~~~~~~~~~~
+%Warning-UNUSEDGENVAR: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:39:15: Genvar is not used: 'b'
+                                                                                                    : ... note: In instance 'speechasic.u_core.u_frame_buffer'
+   39 |     genvar i, b;
+      |               ^
+                       ... For warning description see https://verilator.org/warn/UNUSEDGENVAR?v=5.044
+                       ... Use "/* verilator lint_off UNUSEDGENVAR */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:137:16: Bits of signal are not used: 'next_rd_idx'[7:4]
+                                                                                                      : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  137 |     wire [7:0] next_rd_idx     = cyc + 8'd1;
+      |                ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:170:16: Bits of signal are not used: 'fwd_d_wr_idx'[6:4]
+                                                                                                      : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  170 |     wire [6:0] fwd_d_wr_idx = {cyc[7:1] - 7'd2, 1'b1};        
+      |                ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:171:16: Bits of signal are not used: 'fwd_s_wr_idx'[6:4]
+                                                                                                      : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  171 |     wire [6:0] fwd_s_wr_idx = {cyc[7:1] - 7'd4, 1'b0};        
+      |                ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:176:16: Bits of signal are not used: 'inv_e_wr_idx'[6:4]
+                                                                                                      : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  176 |     wire [6:0] inv_e_wr_idx = {cyc[7:1] - 7'd2, 1'b0};        
+      |                ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:177:16: Bits of signal are not used: 'inv_o_wr_idx'[6:4]
+                                                                                                      : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  177 |     wire [6:0] inv_o_wr_idx = {cyc[7:1] - 7'd4, 1'b1};        
+      |                ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:284:15: Signal is not used: 'nt_wr_is_d'
+                                                                                                      : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  284 |     reg       nt_wr_is_d;
+      |               ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/dsp_sequencer.v:285:15: Signal is not used: 'nt_wr_band'
+                                                                                                      : ... note: In instance 'speechasic.u_core.u_dsp_sequencer'
+  285 |     reg [1:0] nt_wr_band;
+      |               ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/lifting_alu.v:46:33: Bits of signal are not used: 'p1_sum_even'[0]
+                                                                                                   : ... note: In instance 'speechasic.u_core.u_dsp_sequencer.u_lifting_alu'
+   46 |     reg signed [DATA_WIDTH:0]   p1_sum_even;
+      |                                 ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/lifting_alu.v:91:33: Bits of signal are not used: 'u1_sum_d'[1:0]
+                                                                                                   : ... note: In instance 'speechasic.u_core.u_dsp_sequencer.u_lifting_alu'
+   91 |     reg signed [DATA_WIDTH+1:0] u1_sum_d;
+      |                                 ^~~~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[0].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+                ... For warning description see https://verilator.org/warn/LATCH?v=5.044
+                ... Use "/* verilator lint_off LATCH */" and lint_on around source to disable this message.
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[1].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[2].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[3].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[4].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[5].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[6].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[7].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[8].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[9].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[10].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[11].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[12].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[13].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[14].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+%Warning-LATCH: /home/navneet/Downloads/Tapeout/se_asic_factory_test/rtl/frame_buffer.v:55:13: Latch inferred for signal 'speechasic.u_core.u_frame_buffer.gen_word[15].mem_word' (not all control paths of combinational always assign a value)
+                                                                                             : ... Suggest use of always_latch for intentional latches
+   55 |             always @(*) begin
+      |             ^~~~~~
+- V e r i l a t i o n   R e p o r t: Verilator 5.044 2026-01-01 rev v5.040
+- Verilator: Built from 1.188 MB sources in 92 modules, into 0.181 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.079 s (elab=0.009, cvt=0.052, bld=0.000); cpu 0.056 s on 1 threads; alloced 24.207 MB

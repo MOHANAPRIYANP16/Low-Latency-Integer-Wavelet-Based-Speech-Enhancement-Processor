@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec  1 12:19:15 2026
+| Host         : DESKTOP-3082JNT running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Users/MOHAN/Downloads/Documents/projects/SCL_TAPEOUT/topv5_NOV28/reduce_before_working/reduced_clk_12MHz/reports/vivado/post_synth_utilization_hier.rpt
+| Design       : boolean_top_dft
+| Device       : xc7s50csga324-1
+| Speed File   : -1
+| Design State : Synthesized
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------------------+---------------+------------+------------+---------+------+-----+--------+--------+------------+
+|          Instance         |     Module    | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++---------------------------+---------------+------------+------------+---------+------+-----+--------+--------+------------+
+| boolean_top_dft           |         (top) |        868 |        856 |      12 |    0 | 586 |      0 |      0 |          0 |
+|   (boolean_top_dft)       |         (top) |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   u_chip                  |    speechasic |        860 |        848 |      12 |    0 | 566 |      0 |      0 |          0 |
+|     u_core                |  se_asic_core |        799 |        787 |      12 |    0 | 495 |      0 |      0 |          0 |
+|       (u_core)            |  se_asic_core |         11 |         11 |       0 |    0 |  58 |      0 |      0 |          0 |
+|       u_dsp_sequencer     | dsp_sequencer |        572 |        572 |       0 |    0 | 338 |      0 |      0 |          0 |
+|         (u_dsp_sequencer) | dsp_sequencer |        196 |        196 |       0 |    0 | 214 |      0 |      0 |          0 |
+|         u_lifting_alu     |   lifting_alu |        350 |        350 |       0 |    0 | 106 |      0 |      0 |          0 |
+|       u_frame_buffer      |  frame_buffer |        175 |        163 |      12 |    0 |  17 |      0 |      0 |          0 |
+|     u_factory_test        |  factory_test |         45 |         45 |       0 |    0 |  53 |      0 |      0 |          0 |
++---------------------------+---------------+------------+------------+---------+------+-----+--------+--------+------------+
+
+
